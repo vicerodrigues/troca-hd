@@ -22,4 +22,4 @@ from .nucleo import (F_PERDA, P13C, PADRAO, Config, Ion, binomial, corrige_c13, 
                      matriz_c13, matriz_espectros, prepara, reaplica_c13)
 from .ruido import RUIDO_PADRAO, ModeloRuido, estima, estima_residuos, ruido_minimo, variancia_por_faixa
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"

@@ -80,6 +80,7 @@ com 1 % de ruído, as faixas por programação linear e a matriz hipergeométric
 
 ## Versões
 
+- 2.0.1: a ajuda da linha de comando (`--help`) sai em UTF-8 também com a saída redirecionada no Windows.
 - 2.0.0: o ajuste em série, os diagnósticos, a incerteza e a leitura do DATA.MS, sem interface gráfica.
 - A versão 1 (programa com interface gráfica) está na branch `v1`.
 

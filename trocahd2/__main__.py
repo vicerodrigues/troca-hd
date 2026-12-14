@@ -72,6 +72,7 @@ def grava_xlsx(saida: str, nomes, resultados, ruido):
 
 
 def main(argv=None):
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(prog="python -m trocahd2", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ion", nargs=4, type=int, metavar=("nC", "nH", "mz_min", "mz_max"), required=True)
@@ -88,7 +89,6 @@ def main(argv=None):
                     help="DATA.MS: varreduras sem o composto, cuja média é descontada do pico")
     ap.add_argument("--saida", help="arquivo .xlsx de resultados")
     a = ap.parse_args(argv)
-    sys.stdout.reconfigure(encoding="utf-8")
     ion = Ion(*a.ion)
     for av in ion.avisos():
         print("aviso:", av)

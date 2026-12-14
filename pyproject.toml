@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "troca-hd"
-version = "2.0.0"
+version = "2.0.1"
 description = "Frações de isotopólogos deuterados de hidrocarbonetos por CG-EM pelo ajuste em série"
 readme = "README.md"
 license = { file = "LICENSE" }
